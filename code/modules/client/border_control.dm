@@ -4,7 +4,6 @@
 
 
 GLOBAL_LIST_EMPTY(whitelistedCkeys)
-GLOBAL_VAR_INIT(borderControlFile, new /savefile("data/bordercontrol.db"))
 GLOBAL_VAR_INIT(whitelistLoaded, 0)
 
 //////////////////////////////////////////////////////////////////////////////////
@@ -165,6 +164,8 @@ GLOBAL_VAR_INIT(whitelistLoaded, 0)
 
 //////////////////////////////////////////////////////////////////////////////////
 /proc/BC_LoadWhitelist()
+
+	var/borderControlFile = new /savefile("data/bordercontrol.db")
 
 	LAZYCLEARLIST(GLOB.whitelistedCkeys)
 
