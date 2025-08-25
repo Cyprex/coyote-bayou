@@ -181,10 +181,10 @@ GLOBAL_VAR_INIT(whitelistLoaded, 0)
 
 //////////////////////////////////////////////////////////////////////////////////
 /proc/BC_SaveWhitelist()
-	if(!GLOB.whitelistedCkeys)
+	/*if(!GLOB.whitelistedCkeys)
 		return 0
 
 	if(!GLOB.borderControlFile)
 		return 0
 
-	GLOB.borderControlFile["whitelistedCkeys"] << GLOB.whitelistedCkeys
+	GLOB.borderControlFile["whitelistedCkeys"] << GLOB.whitelistedCkeys*/
