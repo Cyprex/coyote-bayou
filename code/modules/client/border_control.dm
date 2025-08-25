@@ -171,10 +171,10 @@ GLOBAL_VAR_INIT(whitelistLoaded, 0)
 
 	LAZYINITLIST(GLOB.whitelistedCkeys)
 
-	if(!GLOB.borderControlFile)
+	if(!borderControlFile)
 		return 0
 
-	GLOB.borderControlFile["whitelistedCkeys"] >> GLOB.whitelistedCkeys
+	borderControlFile["whitelistedCkeys"] >> GLOB.whitelistedCkeys
 
 	GLOB.whitelistLoaded = 1
 
